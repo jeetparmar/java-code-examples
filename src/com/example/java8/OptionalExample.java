@@ -16,9 +16,12 @@ class User {
 
 public class OptionalExample {
 	public static void main(String[] args) {
+		Optional<String> email = Optional.ofNullable(null);
+		System.out.println(email.orElse("default@example.com"));
+
+		Optional.of("jeet@example.com").ifPresent(System.out::println);
 
 		User user = new User("test@example.com");
-
 		Optional.ofNullable(user).map(User::getEmail).ifPresent(System.out::println);
 	}
 }
