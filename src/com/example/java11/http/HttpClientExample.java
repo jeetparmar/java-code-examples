@@ -1,4 +1,4 @@
-package com.example.java11;
+package com.example.java11.http;
 
 import java.net.URI;
 import java.net.http.*;
