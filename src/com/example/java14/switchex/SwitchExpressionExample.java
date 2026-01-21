@@ -1,4 +1,4 @@
-package com.example.java14;
+package com.example.java14.switchex;
 
 public class SwitchExpressionExample {
 

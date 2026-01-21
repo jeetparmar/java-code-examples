@@ -11,7 +11,28 @@ The code is organized by Java version in `src/com/example/`:
 - **java10**: Local-Variable Type Inference (`var`).
 - **java11**: HTTP Client and other Java 11 updates.
 - **java14**: Records, Switch Expressions, and Pattern Matching.
+- **java15**: Text Blocks, Helpful NullPointerExceptions.
+- **java16**: Pattern Matching for `instanceof`, `Stream.toList()`, Records.
+- **java17**: Sealed Classes, Random Generators.
+- **java18**: Simple Web Server, UTF-8 by Default.
+- **java19**: Virtual Threads (Preview), Structured Concurrency (Preview).
 - **java21**: Recent features like Virtual Threads and String Templates.
+
+## Java Version Features
+
+Here is a quick summary of key features introduced in recent Java versions:
+
+*   **Java 8**: Lambda Expressions, Streams API, Date/Time API, Default Methods.
+*   **Java 9**: Module System (Jigsaw), JShell (REPL), Collection Factory Methods.
+*   **Java 10**: Local-Variable Type Inference (`var`).
+*   **Java 11**: HTTP Client (Standard), String Methods (`isBlank`, `lines`, `strip`).
+*   **Java 14**: Switch Expressions (Standard), Records (Preview).
+*   **Java 15**: Text Blocks (Standard), Sealed Classes (Preview).
+*   **Java 16**: Records (Standard), Pattern Matching for `instanceof` (Standard).
+*   **Java 17**: Sealed Classes (Standard).
+*   **Java 18**: Simple Web Server, UTF-8 by Default.
+*   **Java 19**: Virtual Threads (Preview), Structured Concurrency (Preview).
+*   **Java 21**: Virtual Threads (Standard), Sequenced Collections, Record Patterns.
 
 ## Getting Started
 

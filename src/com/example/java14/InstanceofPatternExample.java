@@ -1,7 +1,7 @@
 package com.example.java14;
 
-public class PatternMatchingExample {
-	
+public class InstanceofPatternExample {
+
 	public static void main(String[] args) {
 		Object obj = "Hello Java";
 
